@@ -1,5 +1,9 @@
 # THE WORLD — Sunday 6 December 2026
 
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/egganaufal/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/egganaufal/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+
 A make.fun `news-image-20261206` entry: one program that writes one image
 summing up the world's news of Sunday 6 December 2026 to
 `/output/entry.png`.
@@ -42,3 +46,7 @@ no clock, no randomness — two runs write identical bytes.
 ## License
 
 MIT — see `LICENSE` (SPDX-License-Identifier: MIT).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=bgcz4w0h&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
